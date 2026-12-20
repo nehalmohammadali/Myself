@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myself - File</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Diplomata&display=swap" rel="stylesheet">
+</head>
+<style>
+    * {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+    nav{
+        background-color: #427aa1;
+        color: white;
+        padding: 1px ;
+        width: 100%;
+    }
+    nav img{
+        width: 100px;
+        height: 50px;
+    }
+    nav ul{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-inline: 30px;
+    }
+    nav ul li{
+        list-style: none;
+    }
+    nav ul li a{
+        color: white;
+        font-size: 20px;
+        font-family: 'Courier New', Courier, monospace;
+        text-decoration: none;
+        position: relative;
+    }
+    nav ul li a:hover{
+        color: #05213f;
+        font-weight: 900;
+    }
+    nav ul li a::after{
+        content: " ";
+        position: absolute;
+        width: 0px;
+        background-color: #05213f;
+        border-radius: 20px;
+        top: 30px;
+        left: 0px;
+        transition: width 0.4s ease-in-out;
+    }
+    nav ul li a:hover::after{
+        width: 40px;
+        height: 5px;
+    }
+    .home-section{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: 40px;
+        padding: 40px;
+    }
+    .home-section .image img{
+        width: 500px;
+        height: 400px;
+        border-radius: 50%;
+        margin-top: 100px;
+        max-width: 100%;
+        object-fit: cover;
+    }
+    .home-section .about-me{
+        display: block;
+        justify-content: center;
+        margin-top: 150px;
+        flex: 1;
+        max-width: 600px;
+    }
+    .home-section .about-me p{
+        color: grey;
+        font-size: 13px;
+        margin-bottom: 0%;
+    }
+    .home-section .about-me h2{
+        font-size: 50px;
+        font-family: "Diplomata", serif;
+        font-weight: 400;
+        font-style: normal;
+        margin-top: 0%;
+        color: #064789;
+    }
+    .home-section .about-me h6{
+        font-size: 13px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial,sans-serif;
+        color: #427aa1;
+    }
+    .home-section .about-me i{
+        background-color: #064789;
+        color: white;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        font-size: 20px;
+        top: 50px;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        transform: background .4s ease;
+        cursor: pointer;
+    }
+    .home-section .about-me i:hover{
+        background-color: white;
+        border: 1px solid #05213f;
+        color: #05213f;
+    }
+
+    /* Tablet */
+@media (max-width: 992px) {
+    nav ul {
+        gap: 15px;
+        margin-inline: 20px;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+    }
+
+    .home-section .about-me {
+        margin-inline: 15px;
+    }
+
+    .home-section .about-me h2 {
+        font-size: 35px;
+    }
+
+    .home-section .image img {
+        width: 350px;
+        height: 350px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav ul{
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+    .home-section {
+        flex-direction: column;
+        padding: 20px;
+    }
+    .home-section .about-me img{
+        margin-top: 10px;
+        width: min(85vw , 350vw);
+        height: min(85vw , 350vw);
+    }
+    .home-section .about-me {
+        width: 100%;
+        margin: 20px 0;
+        text-align: center;
+    }
+}
+</style>
+<body>
+    <nav>
+        <ul>
+        <img src="image.png" alt="Main-Image">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#studies">Studies</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="home-section">
+        <div class="about-me">
+            <p>I'm </p>
+            <h2>Nehal Ali</h2>
+            <h6>I am a web developer. and studying in Smiu university in the feild of software engineering. I am good in sports as well. I have worked in many projects. You can click on the link to view my projects.</h6>
+            <i class="fa-brands fa-github"><a href="https://github.com/nehalmohammadali"></a></i>
+            <i class="fa-brands fa-linkedin"><a href="https://www.linkedin.com/in/nehal-mohammad-ali-314a133a3/"></a></i>
+            <i class="fa-solid fa-eye"><a href="#projects"></a></i>
+        </div>
+        <div class="image">
+            <img src="https://i.pinimg.com/1200x/66/f6/6e/66f66ed35505441d3ad81e743164e535.jpg" alt="Main-image">
+        </div>
+    </section>
+</body>
+</html>
