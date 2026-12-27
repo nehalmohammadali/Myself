@@ -8,6 +8,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Diplomata&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plaster&display=swap" rel="stylesheet">
 </head>
 <style>
     * {
@@ -22,7 +25,13 @@ body {
         color: white;
         padding: 1px ;
         width: 100%;
+        position: fixed;
+        top: 0;
     }
+
+#about {
+    scroll-margin-top: 80px;
+}
     nav img{
         width: 100px;
         height: 50px;
@@ -61,6 +70,8 @@ body {
         width: 40px;
         height: 5px;
     }
+
+    /* Home Section */
     .home-section{
         display: flex;
         justify-content: space-around;
@@ -131,11 +142,12 @@ body {
     nav ul li a {
         font-size: 16px;
     }
-
     .home-section .about-me {
         margin-inline: 15px;
     }
-
+    .home-section .about-me p{
+        margin-top: 100px;
+    }
     .home-section .about-me h2 {
         font-size: 35px;
     }
@@ -168,6 +180,301 @@ body {
         text-align: center;
     }
 }
+/* Skills section */
+.skill-section{
+    align-items: center;
+    text-align: center;
+}
+.skill-section h1{
+    font-size: 60px;
+    color: #064789;
+    margin-bottom: 0px;
+}
+.skill-section p{
+    margin-top: 0px;
+    margin-bottom: 50px;
+    color: grey;
+    font-family: 'Courier New', Courier, monospace;
+}
+.skill-section button{
+    padding: 10px 30px;
+    font-size: 20px;
+    margin-inline: 12px;
+    background-color: transparent;
+    border-radius: 30px;
+    font-family: "Plaster", system-ui;
+    background-color: #05213f;
+    border: 5px solid #427aa1;
+    color: white;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.skill-section button:hover{
+    background-color: #427aa1;
+    border: 5px solid #05213f;
+}
+
+/* About Section */
+.About-section .wrap {
+    margin-inline: 100px;
+}
+
+.About-section .wrap > p {
+    margin-bottom: 30px;
+    color: grey;
+}
+
+.About-section .wrap > p span {
+    padding: 5px;
+    background-color: #427aa1;
+    color: white;
+}
+
+.About-section .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.About-section .about {
+    flex: 1;
+}
+
+.About-section .about h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 60px;
+    margin: 0;
+    color: #05213f;
+}
+
+.About-section .about p {
+    color: grey;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.About-section .about a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 30px;
+    color: white;
+    background-color: #064789;
+    border-radius: 30px;
+}
+
+.client-review {
+    flex: 1;
+    margin-right: 0;
+    padding: 30px;
+    background-color: rgb(239, 235, 235);
+    border-radius: 30px;
+}
+
+.client-review > p {
+    font-size: 15px;
+    color: grey;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.client-review img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.client-review .user-profile {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.client-review .aboutuser {
+    margin-left: 12px;
+}
+
+.client-review .aboutuser p {
+    margin: 5px 0 0;
+    color: grey;
+}
+
+.client-review .aboutuser h2 {
+    margin: 0;
+    color: #064789;
+}
+
+/* Tablet */
+@media (max-width: 1001px) {
+    .About-section .wrap {
+        margin-inline: 50px;
+    }
+
+    .About-section .about h1 {
+        font-size: 45px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 887px) {
+    .About-section .wrap {
+        margin-inline: 20px;
+    }
+
+    .About-section .container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .About-section .about h1 {
+        font-size: 40px;
+    }
+
+    .client-review {
+        margin-top: 20px;
+        margin-bottom: 40px;
+    }
+}
+
+.footer-section{
+    display: flex;
+    padding: 30px;
+    border-radius: 30px;
+    background-color: #064789;
+    color: white;
+    margin-top: 100px;
+    justify-content: space-around;
+}
+.footer-section .about-port{
+    width: 50%;
+}
+.footer-section .about-port h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    margin-bottom: 0px;
+}
+.footer-section .social-media ul li , .quick-access ul li{
+    list-style: none;
+    color: white;
+    margin-bottom: 15px;
+}
+.footer-section .social-media ul li a , .quick-access ul li a{
+    text-align: left;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    transition: color .3s ease;
+    cursor: pointer;
+}
+    /* .footer-section .social-media ul li a::after , .quick-access ul li a::after{
+        content: " ";
+        position: absolute;
+        width: 0px;
+        background-color: white;
+        border-radius: 20px;
+        top: 30px;
+        left: 0px;
+        transition: width 0.4s ease-in-out;
+    }
+    .footer-section .social-media ul li a:hover::after , .quick-access ul li a:hover::after {
+        width: 40px;
+        height: 5px;
+    } */
+     @media (max-width: 821px){
+    .footer-section .about-port{
+        width: 30%;
+    }
+     }
+     @media (max-width: 585px) {
+        .footer-section{
+            display: block;
+            padding-block: 30px;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .footer-section .about-port{
+            width: 100%;
+        }
+     }
+     .section {
+    padding: 55px 0;
+}
+
+.studies-section {
+    background: #427aa1;
+    align-items: center;
+    justify-content: center;
+    padding-inline: 30px;
+}
+.project-section {
+    align-items: center;
+    justify-content: center;
+    padding-inline: 30px;
+}
+.studies-section h1 , .project-section h1{
+    font-size: 60px;
+    color: #064789;
+    margin-bottom: 0px;
+    text-align: center;
+}
+.studies-section p{
+    margin-top: 0px;
+    margin-bottom: 50px;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+.project-section p{
+    margin-top: 0px;
+    margin-bottom: 50px;
+    color: grey;
+    font-family: 'Courier New', Courier, monospace;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+.studies-section .card {
+    border: 1px solid #05213f;
+    border-radius: 10px;
+    padding: 20px;
+    background: white;
+}
+.project-section .card {
+    border: 1px solid #05213f;
+    border-radius: 10px;
+    padding: 20px;
+    background: #427aa1;
+}
+.project-section .card h3{
+    margin: 0px;
+    color: #003f7f;
+    font-size: 30px;
+}
+.studies-section .card h3 {
+    margin: 8px 0;
+}
+.studies-section .card p {
+    color: #8d8089;
+    font-size: 13px;
+}
+.project-section .card p{
+    color: white;
+    margin-bottom: 0px;
+    font-size: 15px;
+}
+@media(max-width:700px) {
+    .cards{
+        grid-template-columns: 1fr
+    }
+}
+.project-section .card img{
+    width: 100%;
+    height: 250px;
+}
 </style>
 <body>
     <nav>
@@ -176,11 +483,11 @@ body {
             <li><a href="#home">Home</a></li>
             <li><a href="#studies">Studies</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
+            <li><a href="#project">Projects</a></li>
             <li><a href="#about">About</a></li>
         </ul>
     </nav>
-
+    <!-- Home Section -->
     <section id="home" class="home-section">
         <div class="about-me">
             <p>I'm </p>
@@ -194,5 +501,153 @@ body {
             <img src="https://i.pinimg.com/1200x/66/f6/6e/66f66ed35505441d3ad81e743164e535.jpg" alt="Main-image">
         </div>
     </section>
+    <!-- Studies section -->
+     <section class="studies-section" id="studies">
+            <div class="wrap section">
+                <h1>Studies</h1>
+                <p style="text-align: center;">What I have completed and what i am doig right now</p>
+                <div class="cards">
+                    <article class="card">
+                        <p class="eyebrow">01 / Matric</p>
+                        <h3>IQRA School</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <a class="btn">A+ Grade</a>
+                    </article>
+                    <article class="card">
+                        <p class="eyebrow">02 / Inter</p>
+                        <h3>FG girls college</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <a class="btn">A+ Grade</a>
+                    </article>
+                    <article class="card">
+                        <p class="eyebrow">03 / Diploma</p>
+                        <h3>Aptech institute</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <a class="btn">4.0 GPA</a>
+                    </article>
+                    <article class="card">
+                        <p class="eyebrow">04 / Graduate</p>
+                        <h3>SMI university</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        <a class="btn">On Going</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    <!-- Skills Section -->
+      <section class="skill-section" id="skills">
+            <div class="wrap section">
+            <h1>Skills</h1>
+            <p>I have skilled in the following</p>
+            <div class="fields">
+            <button>Html</button>
+            <button>CSS</button>
+            <button>Java</button>
+            <button>C</button>
+            <button>Php</button>
+            <button>Python</button>
+            <button>Bootstrap</button>
+            <button>JQuery</button>
+            <button>Laravel</button>
+        </div>
+            </div>
+        </section>
+
+    <!-- Project -->
+     <section class="project-section" id="project">
+            <div class="wrap section">
+                <h1>Projects</h1>
+                <p style="text-align: center;">The projects i have worked on, are as follows</p>
+                <div class="cards">
+                    <article class="card">
+                        <img src="https://i.pinimg.com/736x/a1/8a/3b/a18a3b66346cd06d8883b870f328bec0.jpg" alt="First Project">
+                        <h3>Hair Spa Website</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </article>
+                    <article class="card">
+                        <img src="https://i.pinimg.com/736x/09/c6/e5/09c6e5864e098d4ac3a6fede809bb2e5.jpg" alt="Second Project">
+                        <h3>Hospital Management Website</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </article>
+                    <article class="card">
+                        <img src="https://i.pinimg.com/1200x/02/31/d8/0231d8ff81750c9e0c533f563acf7d14.jpg" alt="Third Project">
+                        <h3>Portfolio Website</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+     <!-- About Section -->
+
+<!-- About Section -->
+<section class="About-section" id="about">
+    <div class="wrap section">
+
+        <p>Client <span>Testimonial</span></p>
+
+        <div class="container">
+
+            <div class="about">
+                <h1>What They Say About Us?</h1>
+
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Fugiat impedit quas, nostrum unde id mollitia modi debitis?
+                    Aut eos voluptatem non delectus dolorum.
+                </p>
+
+                <a href="projects">Learn More</a>
+            </div>
+
+            <div class="client-review">
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Quisquam culpa nesciunt a nemo, similique nihil, ex ipsa
+                    officiis beatae totam cum, quaerat harum eaque nisi
+                    asperiores sequi tenetur facere! Consectetur!
+                </p>
+
+                <div class="user-profile">
+                    <img
+                        src="https://i.pinimg.com/736x/6d/8d/cd/6d8dcdbada45ee9125adc0923b7baa1e.jpg"
+                        alt="Client profile picture"
+                    >
+
+                    <div class="aboutuser">
+                        <h2>John Wick</h2>
+                        <p>Client</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+      <!-- Footer section -->
+       <section class="footer-section">
+        <div class="about-port">
+            <h1>Profolio</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error magnam dolore, quam impedit excepturi ad non deserunt suscipit cupiditate laboriosam nisi sint laudantium sequi voluptate? Veritatis reiciendis ab soluta aspernatur!Lorem</p>
+        </div>
+        <div class="quick-access">
+            <h1>Quick Access</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#studies">Studies</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#project">Projects</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+        <div class="social-media">
+            <h1>Social Media</h1>
+            <ul>
+                <li><i class="fa-brands fa-github"><a href="https://github.com/nehalmohammadali">Github</a></i></li>
+                <li><i class="fa-brands fa-linkedin"><a href="https://www.linkedin.com/in/nehal-mohammad-ali-314a133a3/">Linkedin</a></i></li>
+                <li><i class="fa-solid fa-instagram"><a href="#">Instagram</a></i></li>
+            </ul>
+        </div>
+       </section>
 </body>
 </html>
